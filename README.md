@@ -69,7 +69,7 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-    <img src="https://streak-stats.demolab.com?user=mmohamed707&theme=tokyonight&hide_border=true&border_radius=10"
+    <img src="https://streak-stats.demolab.com?user=mazen-mohamed7&theme=tokyonight&hide_border=true&border_radius=10"
         width="48%" />
   
 </p>
